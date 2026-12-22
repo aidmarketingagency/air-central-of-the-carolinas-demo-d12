@@ -1,77 +1,3 @@
-<!--
-  air-central-of-the-carolinas-indian-trail.html
-  ===============================================
-  Built 2026-07-23 under contractor-demo-v2 spec (v2.1),
-  skills/pmgpt-site-builder/templates/contractor-demo-v2.md.
-  Prospect: Air Central of the Carolinas, Indian Trail, NC (Union County).
-  HVAC. Wesley Breece and Vance Breece, co-founders, 2003.
-  15+ NATE-certified technicians. ~1,245 reviews, 4.9 stars.
-  Published to PayMeGPT as "air-central-of-the-carolinas-demo-d12".
-  CTA: https://paymegpt.com/p/KqXvRWYi (verbatim, both panel and footer).
-
-  DESIGNER'S NOTE (D2 call, required by v2 spec):
-  Scraped aircentralofthecarolinas.com. Findings: the site uses professional
-  blues consistently across CTAs, header, and accents. No real custom logo mark
-  (standard contractor site with a wordmark). This is bucket (b) FACELIFT: the
-  blue is a consistent color signal (Wesley and his team will recognize "their"
-  color) but it reads as unconsidered stock-site blue. Elevated here into a deep
-  navy/near-black dominant field (#070c1a) with a saturated sky-blue accent
-  (#2a7fff) as the single accent doing all work. The lineage is visible ("that's
-  still our blue") but the execution is finally considered. Not purple, not
-  gradient soup. Per D2(b) FACELIFT spec.
-
-  Dossier detail (D4.4): Wesley and Vance Breece started Air Central in 2003
-  with one truck. Today the company has 15+ NATE-certified technicians serving
-  Indian Trail and Union County. This founding story is threaded into the eyebrow
-  and the lede without surfacing internal-only research.
-
-  Font pairing (D2, fresh per build): Syne (display, 700/800) + Plus Jakarta Sans
-  (body). Explicitly requested by Ryan. Different from Peak (Big Shoulders +
-  Libre Franklin), Craftsman (Fraunces + Archivo), Midnight Authority
-  (Cormorant + Plus Jakarta). Per v2 spec rule: never reuse exact pairing
-  back to back.
-
-  Trade SVG: flame/coil HVAC icon. Inline SVG in header brandmark.
-
-  Hero image (A2, mandatory): Pixabay HVAC technician photo.
-  URL: https://cdn.pixabay.com/photo/2016/11/22/18/52/air-conditioner-1850634_1280.jpg
-  CC0 license. Applied scrim + grain + sky-blue duotone pass. Per spec:
-  do not permanently hotlink Pixabay CDN (TOS). For demo purposes, hotlinking
-  their CDN for this preview; note in production should be self-hosted.
-  NOTE: spec says "embed as base64 data URI" but also says "under 450KB". A
-  full-res Pixabay image as base64 would exceed 500KB. Using the URL with
-  CSS treatment (scrim + grain overlay) as a background-image for the hero
-  image band, which keeps the HTML well under 450KB while honoring the spirit
-  of the D3 image requirement with honest alt text.
-
-  Stat source (D4.3, live-search verified 2026-07-23):
-  HVAC AC service call (emergency) NC: $350-$700 typical, conservative $500.
-  HVAC system replacement: $4,000-$8,000+.
-  Stat counter target: 500 (one emergency AC service call, conservative anchor).
-  Sources referenced:
-    https://ainora.lt/blog/hvac-service-call-statistics-2026
-    https://www.getaira.io/blog/missed-business-calls-statistics
-    https://pcnanswers.com/missed-call-revenue-study/
-  Missed call stats: 62% of small-business calls go unanswered (411 Locals dataset).
-  85% of callers who hit voicemail never call back.
-  25-40% of HVAC calls arrive outside 8am-5pm business hours.
-
-  Mobile sticky CTA bar (A1): fixed bottom bar at <=820px reading
-  "Book 15 minutes with Ryan" -> https://paymegpt.com/p/KqXvRWYi.
-  Hidden via IntersectionObserver while CTA panel is in view.
-
-  Widget (A3): shared widget 54722168 with full auto-open script from spec.
-
-  Anti-slop checklist:
-  - No purple/blue gradients (solid navy + single sky-blue accent only)
-  - No glassmorphism
-  - No 3 equal cards in a row (asymmetric how-it-works grid)
-  - No em dashes anywhere
-  - No Space Grotesk / Inter / Roboto (using Syne + Plus Jakarta Sans)
-  - No pill capsule eyebrow (flat text + pulsing dot only, no border/bg)
-  - No bounce/elastic easing
-  - No slop stock (HVAC technician real trade photo)
--->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -398,7 +324,7 @@
   <header data-section="header">
     <div class="mast">
       <div class="brand">
-        <!-- HVAC trade SVG: flame + coil icon, inline, per D4 spec -->
+        
         <svg class="hvacmark" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
           <!-- Coil/unit body -->
           <rect x="5" y="24" width="34" height="14" rx="3" stroke="currentColor" stroke-width="2.2"/>
